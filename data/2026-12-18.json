@@ -349,7 +349,14 @@
       "intraday_call": {
         "direction": "偏多延續 📈",
         "cls": "bull"
-      }
+      },
+      "actual": "平 +0.29% ✗",
+      "actual_pct": 0.29,
+      "hit": false,
+      "open_actual": "開高 +2.87% ✓",
+      "open_hit": true,
+      "intraday_actual": "跌 -2.51% ✗",
+      "intraday_hit": false
     },
     "financial": {
       "direction": "偏多 📈",
@@ -466,7 +473,14 @@
       "intraday_call": {
         "direction": "偏多延續 📈",
         "cls": "bull"
-      }
+      },
+      "actual": "平 -0.36% ✗",
+      "actual_pct": -0.36,
+      "hit": false,
+      "open_actual": "開高 +1.59% ✓",
+      "open_hit": true,
+      "intraday_actual": "跌 -1.92% ✗",
+      "intraday_hit": false
     },
     "traditional": {
       "direction": "偏多 📈",
@@ -581,7 +595,14 @@
       "intraday_call": {
         "direction": "偏多延續 📈",
         "cls": "bull"
-      }
+      },
+      "actual": "漲 +0.77% ✓",
+      "actual_pct": 0.77,
+      "hit": true,
+      "open_actual": "開高 +1.05% ✓",
+      "open_hit": true,
+      "intraday_actual": "平 -0.27% ✗",
+      "intraday_hit": false
     },
     "dividend": {
       "direction": "偏多 📈",
@@ -718,7 +739,14 @@
       "intraday_call": {
         "direction": "方向不明 ➡️",
         "cls": "flat"
-      }
+      },
+      "actual": "跌 -0.75% ✗",
+      "actual_pct": -0.75,
+      "hit": false,
+      "open_actual": "開高 +1.66% ✓",
+      "open_hit": true,
+      "intraday_actual": "跌 -2.37% ✗",
+      "intraday_hit": false
     },
     "bond": {
       "direction": "偏空 📉",
@@ -834,10 +862,23 @@
       "intraday_call": {
         "direction": "偏空延續 📉",
         "cls": "bear"
-      }
+      },
+      "actual": "平 -0.23% ✗",
+      "actual_pct": -0.23,
+      "hit": false,
+      "open_actual": "開低 -0.45% ✓",
+      "open_hit": true,
+      "intraday_actual": "平 +0.23% ✗",
+      "intraday_hit": false
     }
   },
   "date": "2026-12-18",
   "generated_at": "2026-12-18 08:20",
-  "actual": null
+  "actual": "漲 +0.44% ✓",
+  "actual_pct": 0.44,
+  "hit": true,
+  "open_actual": "開高 +1.99% ✓",
+  "open_hit": true,
+  "intraday_actual": "跌 -1.52% ✗",
+  "intraday_hit": false
 }
