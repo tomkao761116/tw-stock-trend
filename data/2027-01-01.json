@@ -1,0 +1,825 @@
+{
+  "direction": "偏空 📉",
+  "total_score": -8.12,
+  "factors": [
+    {
+      "key": "night_futures",
+      "name": "台指期夜盤",
+      "value": "-1.87% (夜盤38470)",
+      "base": -1.0,
+      "weight": 3.5,
+      "contribution": -3.5,
+      "note": "",
+      "analysis": "力道非常強，夜盤賣壓明顯，市場資金已提前反映保守氣氛，開盤承壓機率較高"
+    },
+    {
+      "key": "sox",
+      "name": "費半 SOX",
+      "value": "-1.60%",
+      "base": -0.8,
+      "weight": 2.5,
+      "contribution": -2.0,
+      "note": "",
+      "analysis": "力道非常強，半導體類股走弱，對台股科技權值股形成壓力"
+    },
+    {
+      "key": "tsm_adr",
+      "name": "台積電 ADR",
+      "value": "-0.67%",
+      "base": -0.34,
+      "weight": 2.5,
+      "contribution": -0.84,
+      "note": "",
+      "analysis": "力道溫和，台積電美股走弱，開盤承壓機率高"
+    },
+    {
+      "key": "nasdaq",
+      "name": "那斯達克",
+      "value": "-0.96%",
+      "base": -0.64,
+      "weight": 2.0,
+      "contribution": -1.28,
+      "note": "",
+      "analysis": "力道明顯，美國科技股氣氛轉弱，台股類股連動承壓"
+    },
+    {
+      "key": "foreign_buy",
+      "name": "外資買賣超",
+      "value": "-214.7 億",
+      "base": -1.0,
+      "weight": 0.5,
+      "contribution": -0.5,
+      "note": "",
+      "analysis": "力道非常強，外資賣超，籌碼面轉為保守"
+    },
+    {
+      "key": "foreign_futures",
+      "name": "外資期貨",
+      "value": "淨-102910 口 (Δ+1642)",
+      "base": 0.21,
+      "weight": 1.5,
+      "contribution": 0.31,
+      "note": "",
+      "analysis": "力道輕微，外資期貨轉為加碼做多，對後市偏樂觀"
+    },
+    {
+      "key": "usdtwd",
+      "name": "台幣匯率",
+      "value": "+0.18%",
+      "base": -0.36,
+      "weight": 0.5,
+      "contribution": -0.18,
+      "note": "",
+      "analysis": "力道溫和，台幣貶值，外資匯兌動能較不利進場買股"
+    },
+    {
+      "key": "vix",
+      "name": "VIX 恐慌",
+      "value": "17.7",
+      "base": 0,
+      "weight": 2.0,
+      "contribution": 0.0,
+      "note": "",
+      "analysis": "幾乎中性"
+    },
+    {
+      "key": "margin",
+      "name": "融資餘額(反向)",
+      "value": "餘額4219億 (+0.38%)",
+      "base": -0.25,
+      "weight": 0.5,
+      "contribution": -0.13,
+      "note": "",
+      "analysis": "力道溫和，融資餘額增加，散戶槓桿轉高，需留意過熱風險"
+    }
+  ],
+  "threshold_scale": 1.5,
+  "thresholds": [
+    4.5,
+    -4.5
+  ],
+  "attribution": {
+    "bull_force": 0.31,
+    "bear_force": -8.43,
+    "push": [
+      {
+        "key": "foreign_futures",
+        "name": "外資期貨",
+        "value": "淨-102910 口 (Δ+1642)",
+        "base": 0.21,
+        "weight": 1.5,
+        "contribution": 0.31,
+        "note": "",
+        "analysis": "力道輕微，外資期貨轉為加碼做多，對後市偏樂觀"
+      }
+    ],
+    "drag": [
+      {
+        "key": "night_futures",
+        "name": "台指期夜盤",
+        "value": "-1.87% (夜盤38470)",
+        "base": -1.0,
+        "weight": 3.5,
+        "contribution": -3.5,
+        "note": "",
+        "analysis": "力道非常強，夜盤賣壓明顯，市場資金已提前反映保守氣氛，開盤承壓機率較高"
+      },
+      {
+        "key": "sox",
+        "name": "費半 SOX",
+        "value": "-1.60%",
+        "base": -0.8,
+        "weight": 2.5,
+        "contribution": -2.0,
+        "note": "",
+        "analysis": "力道非常強，半導體類股走弱，對台股科技權值股形成壓力"
+      },
+      {
+        "key": "nasdaq",
+        "name": "那斯達克",
+        "value": "-0.96%",
+        "base": -0.64,
+        "weight": 2.0,
+        "contribution": -1.28,
+        "note": "",
+        "analysis": "力道明顯，美國科技股氣氛轉弱，台股類股連動承壓"
+      },
+      {
+        "key": "tsm_adr",
+        "name": "台積電 ADR",
+        "value": "-0.67%",
+        "base": -0.34,
+        "weight": 2.5,
+        "contribution": -0.84,
+        "note": "",
+        "analysis": "力道溫和，台積電美股走弱，開盤承壓機率高"
+      },
+      {
+        "key": "foreign_buy",
+        "name": "外資買賣超",
+        "value": "-214.7 億",
+        "base": -1.0,
+        "weight": 0.5,
+        "contribution": -0.5,
+        "note": "",
+        "analysis": "力道非常強，外資賣超，籌碼面轉為保守"
+      },
+      {
+        "key": "usdtwd",
+        "name": "台幣匯率",
+        "value": "+0.18%",
+        "base": -0.36,
+        "weight": 0.5,
+        "contribution": -0.18,
+        "note": "",
+        "analysis": "力道溫和，台幣貶值，外資匯兌動能較不利進場買股"
+      },
+      {
+        "key": "margin",
+        "name": "融資餘額(反向)",
+        "value": "餘額4219億 (+0.38%)",
+        "base": -0.25,
+        "weight": 0.5,
+        "contribution": -0.13,
+        "note": "",
+        "analysis": "力道溫和，融資餘額增加，散戶槓桿轉高，需留意過熱風險"
+      }
+    ],
+    "neutral": [
+      {
+        "key": "vix",
+        "name": "VIX 恐慌",
+        "value": "17.7",
+        "base": 0,
+        "weight": 2.0,
+        "contribution": 0.0,
+        "note": "",
+        "analysis": "幾乎中性"
+      }
+    ]
+  },
+  "reasoning": "主由「台指期夜盤、費半 SOX、那斯達克」壓低（合計 -8.4）；「外資期貨」提供支撐（+0.3），但不足以扭轉方向。",
+  "confidence": {
+    "label": "高",
+    "dots": "●●●●○",
+    "note": ""
+  },
+  "plain_summary": "昨晚台指期夜盤、美國半導體股表現疲弱，可能拖累今天台股偏向下跌。雖然外資期貨部位提供一些支撐，但力道不足以扭轉方向。",
+  "open_call": {
+    "direction": "開低 📉",
+    "cls": "bear"
+  },
+  "intraday_call": {
+    "direction": "偏空延續 📉",
+    "cls": "bear"
+  },
+  "signals_conflict": false,
+  "events": [
+    {
+      "date": "2027-01-01",
+      "type": "非農",
+      "note": "美國非農就業（台北晚間公布）"
+    }
+  ],
+  "categories": {
+    "tech": {
+      "direction": "偏空 📉",
+      "total_score": -7.36,
+      "factors": [
+        {
+          "key": "night_futures",
+          "name": "台指期夜盤",
+          "value": "-1.87% (夜盤38470)",
+          "base": -1.0,
+          "weight": 2.5,
+          "contribution": -2.5,
+          "note": "",
+          "analysis": "力道非常強，夜盤賣壓明顯，市場資金已提前反映保守氣氛，開盤承壓機率較高"
+        },
+        {
+          "key": "sox",
+          "name": "費半 SOX",
+          "value": "-1.60%",
+          "base": -0.8,
+          "weight": 3.0,
+          "contribution": -2.4,
+          "note": "",
+          "analysis": "力道非常強，半導體類股走弱，對台股科技權值股形成壓力"
+        },
+        {
+          "key": "tsm_adr",
+          "name": "台積電 ADR",
+          "value": "-0.67%",
+          "base": -0.34,
+          "weight": 2.5,
+          "contribution": -0.84,
+          "note": "",
+          "analysis": "力道溫和，台積電美股走弱，開盤承壓機率高"
+        },
+        {
+          "key": "nasdaq",
+          "name": "那斯達克",
+          "value": "-0.96%",
+          "base": -0.64,
+          "weight": 1.5,
+          "contribution": -0.96,
+          "note": "",
+          "analysis": "力道明顯，美國科技股氣氛轉弱，台股類股連動承壓"
+        },
+        {
+          "key": "nvda",
+          "name": "輝達(NVDA)",
+          "value": "-1.33%",
+          "base": -0.33,
+          "weight": 2.0,
+          "contribution": -0.67,
+          "note": "",
+          "analysis": "力道溫和，輝達股價走弱，AI需求疑慮升溫，對台灣科技供應鏈訂單展望形成壓力"
+        }
+      ],
+      "threshold_scale": 1.5,
+      "thresholds": [
+        6.0,
+        -6.0
+      ],
+      "attribution": {
+        "bull_force": 0,
+        "bear_force": -7.37,
+        "push": [],
+        "drag": [
+          {
+            "key": "night_futures",
+            "name": "台指期夜盤",
+            "value": "-1.87% (夜盤38470)",
+            "base": -1.0,
+            "weight": 2.5,
+            "contribution": -2.5,
+            "note": "",
+            "analysis": "力道非常強，夜盤賣壓明顯，市場資金已提前反映保守氣氛，開盤承壓機率較高"
+          },
+          {
+            "key": "sox",
+            "name": "費半 SOX",
+            "value": "-1.60%",
+            "base": -0.8,
+            "weight": 3.0,
+            "contribution": -2.4,
+            "note": "",
+            "analysis": "力道非常強，半導體類股走弱，對台股科技權值股形成壓力"
+          },
+          {
+            "key": "nasdaq",
+            "name": "那斯達克",
+            "value": "-0.96%",
+            "base": -0.64,
+            "weight": 1.5,
+            "contribution": -0.96,
+            "note": "",
+            "analysis": "力道明顯，美國科技股氣氛轉弱，台股類股連動承壓"
+          },
+          {
+            "key": "tsm_adr",
+            "name": "台積電 ADR",
+            "value": "-0.67%",
+            "base": -0.34,
+            "weight": 2.5,
+            "contribution": -0.84,
+            "note": "",
+            "analysis": "力道溫和，台積電美股走弱，開盤承壓機率高"
+          },
+          {
+            "key": "nvda",
+            "name": "輝達(NVDA)",
+            "value": "-1.33%",
+            "base": -0.33,
+            "weight": 2.0,
+            "contribution": -0.67,
+            "note": "",
+            "analysis": "力道溫和，輝達股價走弱，AI需求疑慮升溫，對台灣科技供應鏈訂單展望形成壓力"
+          }
+        ],
+        "neutral": []
+      },
+      "reasoning": "主由「台指期夜盤、費半 SOX、那斯達克」壓低（合計 -7.4），且無明顯支撐因子。",
+      "confidence": {
+        "label": "偏低",
+        "dots": "●●○○○",
+        "note": ""
+      },
+      "plain_summary": "昨晚台指期夜盤、美國半導體股表現疲弱，可能拖累今天台股偏向下跌。",
+      "label": "科技股/半導體",
+      "open_call": {
+        "direction": "開低 📉",
+        "cls": "bear"
+      },
+      "intraday_call": {
+        "direction": "方向不明 ➡️",
+        "cls": "flat"
+      }
+    },
+    "financial": {
+      "direction": "震盪 ➡️",
+      "total_score": -1.8,
+      "factors": [
+        {
+          "key": "xlf",
+          "name": "美股金融類股",
+          "value": "-0.96%",
+          "base": -0.64,
+          "weight": 2.5,
+          "contribution": -1.6,
+          "note": "",
+          "analysis": "力道明顯，美股金融股走弱，資金氣氛保守，對台股金融股形成壓力"
+        },
+        {
+          "key": "tnx",
+          "name": "美債10年殖利率",
+          "value": "+2.85%",
+          "base": 0.95,
+          "weight": 0.5,
+          "contribution": 0.48,
+          "note": "",
+          "analysis": "力道非常強，殖利率走升，銀行放款利差看漲，對金融股偏多"
+        },
+        {
+          "key": "usdtwd",
+          "name": "台幣匯率",
+          "value": "+0.18%",
+          "base": -0.36,
+          "weight": 0.5,
+          "contribution": -0.18,
+          "note": "",
+          "analysis": "力道溫和，台幣貶值，外資匯兌動能較不利進場買股"
+        },
+        {
+          "key": "foreign_buy",
+          "name": "外資買賣超",
+          "value": "-214.7 億",
+          "base": -1.0,
+          "weight": 0.5,
+          "contribution": -0.5,
+          "note": "",
+          "analysis": "力道非常強，外資賣超，籌碼面轉為保守"
+        }
+      ],
+      "threshold_scale": 1.5,
+      "thresholds": [
+        2.7,
+        -2.7
+      ],
+      "attribution": {
+        "bull_force": 0.48,
+        "bear_force": -2.28,
+        "push": [
+          {
+            "key": "tnx",
+            "name": "美債10年殖利率",
+            "value": "+2.85%",
+            "base": 0.95,
+            "weight": 0.5,
+            "contribution": 0.48,
+            "note": "",
+            "analysis": "力道非常強，殖利率走升，銀行放款利差看漲，對金融股偏多"
+          }
+        ],
+        "drag": [
+          {
+            "key": "xlf",
+            "name": "美股金融類股",
+            "value": "-0.96%",
+            "base": -0.64,
+            "weight": 2.5,
+            "contribution": -1.6,
+            "note": "",
+            "analysis": "力道明顯，美股金融股走弱，資金氣氛保守，對台股金融股形成壓力"
+          },
+          {
+            "key": "foreign_buy",
+            "name": "外資買賣超",
+            "value": "-214.7 億",
+            "base": -1.0,
+            "weight": 0.5,
+            "contribution": -0.5,
+            "note": "",
+            "analysis": "力道非常強，外資賣超，籌碼面轉為保守"
+          },
+          {
+            "key": "usdtwd",
+            "name": "台幣匯率",
+            "value": "+0.18%",
+            "base": -0.36,
+            "weight": 0.5,
+            "contribution": -0.18,
+            "note": "",
+            "analysis": "力道溫和，台幣貶值，外資匯兌動能較不利進場買股"
+          }
+        ],
+        "neutral": []
+      },
+      "reasoning": "總分 -1.8 原達偏空標準，但今日為事件日、門檻提高，轉為觀望。主要力道來自「美股金融類股、外資買賣超、台幣匯率」。",
+      "confidence": {
+        "label": "方向不明",
+        "dots": "○○○○○",
+        "note": "多空力道相當，建議觀望"
+      },
+      "plain_summary": "今天偏多與偏空的力道差不多，方向不明確，建議先觀望，不宜追高或殺低。",
+      "label": "金融股",
+      "open_call": {
+        "direction": "平開/觀望 ➡️",
+        "cls": "flat"
+      },
+      "intraday_call": {
+        "direction": "方向不明 ➡️",
+        "cls": "flat"
+      }
+    },
+    "traditional": {
+      "direction": "震盪 ➡️",
+      "total_score": -0.94,
+      "factors": [
+        {
+          "key": "oil",
+          "name": "WTI原油",
+          "value": "N/A",
+          "base": null,
+          "weight": 1.0,
+          "contribution": 0.0,
+          "note": "資料缺漏，未計入"
+        },
+        {
+          "key": "copper",
+          "name": "銅期貨",
+          "value": "N/A",
+          "base": null,
+          "weight": 2.0,
+          "contribution": 0.0,
+          "note": "資料缺漏，未計入"
+        },
+        {
+          "key": "dxy",
+          "name": "美元指數",
+          "value": "+0.42%",
+          "base": -0.7,
+          "weight": 1.5,
+          "contribution": -1.05,
+          "note": "",
+          "analysis": "力道明顯，美元走弱，原物料價格獲得支撐，對傳產類股偏多"
+        },
+        {
+          "key": "bdry",
+          "name": "航運指數(BDI代理)",
+          "value": "+0.32%",
+          "base": 0.11,
+          "weight": 1.0,
+          "contribution": 0.11,
+          "note": "",
+          "analysis": "力道輕微，運價走升，航運類股獲利展望轉佳"
+        }
+      ],
+      "threshold_scale": 1.5,
+      "thresholds": [
+        1.2,
+        -1.2
+      ],
+      "attribution": {
+        "bull_force": 0.11,
+        "bear_force": -1.05,
+        "push": [
+          {
+            "key": "bdry",
+            "name": "航運指數(BDI代理)",
+            "value": "+0.32%",
+            "base": 0.11,
+            "weight": 1.0,
+            "contribution": 0.11,
+            "note": "",
+            "analysis": "力道輕微，運價走升，航運類股獲利展望轉佳"
+          }
+        ],
+        "drag": [
+          {
+            "key": "dxy",
+            "name": "美元指數",
+            "value": "+0.42%",
+            "base": -0.7,
+            "weight": 1.5,
+            "contribution": -1.05,
+            "note": "",
+            "analysis": "力道明顯，美元走弱，原物料價格獲得支撐，對傳產類股偏多"
+          }
+        ],
+        "neutral": []
+      },
+      "reasoning": "總分 -0.9 原達偏空標準，但今日為事件日、門檻提高，轉為觀望。主要力道來自「美元指數」。",
+      "confidence": {
+        "label": "方向不明",
+        "dots": "○○○○○",
+        "note": "多空力道相當，建議觀望"
+      },
+      "plain_summary": "今天偏多與偏空的力道差不多，方向不明確，建議先觀望，不宜追高或殺低。",
+      "label": "傳產/原物料/航運",
+      "open_call": {
+        "direction": "平開/觀望 ➡️",
+        "cls": "flat"
+      },
+      "intraday_call": {
+        "direction": "方向不明 ➡️",
+        "cls": "flat"
+      }
+    },
+    "dividend": {
+      "direction": "偏空 📉",
+      "total_score": -3.11,
+      "factors": [
+        {
+          "key": "tnx_inv",
+          "name": "美債10年殖利率(債券效應)",
+          "value": "+2.85%",
+          "base": -0.95,
+          "weight": 0.5,
+          "contribution": -0.48,
+          "note": "",
+          "analysis": "力道非常強，殖利率走升，資金可能轉向新發債券，對高股息股與債券型ETF形成壓力"
+        },
+        {
+          "key": "xlf",
+          "name": "美股金融類股",
+          "value": "-0.96%",
+          "base": -0.64,
+          "weight": 2.0,
+          "contribution": -1.28,
+          "note": "",
+          "analysis": "力道明顯，美股金融股走弱，資金氣氛保守，對台股金融股形成壓力"
+        },
+        {
+          "key": "xlu",
+          "name": "美股公用事業ETF",
+          "value": "-0.88%",
+          "base": -0.68,
+          "weight": 1.0,
+          "contribution": -0.68,
+          "note": "",
+          "analysis": "力道明顯，美股公用事業走弱，債券替代股氣氛保守，對台股高股息族群形成壓力"
+        },
+        {
+          "key": "foreign_buy",
+          "name": "外資買賣超",
+          "value": "-214.7 億",
+          "base": -1.0,
+          "weight": 0.5,
+          "contribution": -0.5,
+          "note": "",
+          "analysis": "力道非常強，外資賣超，籌碼面轉為保守"
+        },
+        {
+          "key": "usdtwd",
+          "name": "台幣匯率",
+          "value": "+0.18%",
+          "base": -0.36,
+          "weight": 0.5,
+          "contribution": -0.18,
+          "note": "",
+          "analysis": "力道溫和，台幣貶值，外資匯兌動能較不利進場買股"
+        }
+      ],
+      "threshold_scale": 1.5,
+      "thresholds": [
+        2.7,
+        -2.7
+      ],
+      "attribution": {
+        "bull_force": 0,
+        "bear_force": -3.12,
+        "push": [],
+        "drag": [
+          {
+            "key": "xlf",
+            "name": "美股金融類股",
+            "value": "-0.96%",
+            "base": -0.64,
+            "weight": 2.0,
+            "contribution": -1.28,
+            "note": "",
+            "analysis": "力道明顯，美股金融股走弱，資金氣氛保守，對台股金融股形成壓力"
+          },
+          {
+            "key": "xlu",
+            "name": "美股公用事業ETF",
+            "value": "-0.88%",
+            "base": -0.68,
+            "weight": 1.0,
+            "contribution": -0.68,
+            "note": "",
+            "analysis": "力道明顯，美股公用事業走弱，債券替代股氣氛保守，對台股高股息族群形成壓力"
+          },
+          {
+            "key": "foreign_buy",
+            "name": "外資買賣超",
+            "value": "-214.7 億",
+            "base": -1.0,
+            "weight": 0.5,
+            "contribution": -0.5,
+            "note": "",
+            "analysis": "力道非常強，外資賣超，籌碼面轉為保守"
+          },
+          {
+            "key": "tnx_inv",
+            "name": "美債10年殖利率(債券效應)",
+            "value": "+2.85%",
+            "base": -0.95,
+            "weight": 0.5,
+            "contribution": -0.48,
+            "note": "",
+            "analysis": "力道非常強，殖利率走升，資金可能轉向新發債券，對高股息股與債券型ETF形成壓力"
+          },
+          {
+            "key": "usdtwd",
+            "name": "台幣匯率",
+            "value": "+0.18%",
+            "base": -0.36,
+            "weight": 0.5,
+            "contribution": -0.18,
+            "note": "",
+            "analysis": "力道溫和，台幣貶值，外資匯兌動能較不利進場買股"
+          }
+        ],
+        "neutral": []
+      },
+      "reasoning": "主由「美股金融類股、美股公用事業ETF、外資買賣超」壓低（合計 -3.1），且無明顯支撐因子。",
+      "confidence": {
+        "label": "偏低",
+        "dots": "●●○○○",
+        "note": ""
+      },
+      "plain_summary": "昨晚美股金融類股、美股公用事業ETF表現疲弱，可能拖累今天台股偏向下跌。",
+      "label": "股息型",
+      "open_call": {
+        "direction": "開低 📉",
+        "cls": "bear"
+      },
+      "intraday_call": {
+        "direction": "方向不明 ➡️",
+        "cls": "flat"
+      }
+    },
+    "bond": {
+      "direction": "偏空 📉",
+      "total_score": -5.4,
+      "factors": [
+        {
+          "key": "tlt",
+          "name": "美國20年期公債ETF",
+          "value": "-1.74%",
+          "base": -1.0,
+          "weight": 3.0,
+          "contribution": -3.0,
+          "note": "",
+          "analysis": "力道非常強，美債價格走跌，台灣債券型ETF開盤同向承壓"
+        },
+        {
+          "key": "tnx_inv",
+          "name": "美債10年殖利率(債券效應)",
+          "value": "+2.85%",
+          "base": -0.95,
+          "weight": 2.0,
+          "contribution": -1.9,
+          "note": "",
+          "analysis": "力道非常強，殖利率走升，資金可能轉向新發債券，對高股息股與債券型ETF形成壓力"
+        },
+        {
+          "key": "vix_bond",
+          "name": "VIX 恐慌(避險效應)",
+          "value": "17.7",
+          "base": 0,
+          "weight": 0.5,
+          "contribution": 0.0,
+          "note": "",
+          "analysis": "幾乎中性"
+        },
+        {
+          "key": "move",
+          "name": "美債波動率指數(MOVE)",
+          "value": "+13.15% (100.3)",
+          "base": -1.0,
+          "weight": 0.5,
+          "contribution": -0.5,
+          "note": "",
+          "analysis": "力道非常強，債市波動率升溫，利率前景不確定性升高，對債券型ETF形成壓力"
+        }
+      ],
+      "threshold_scale": 1.5,
+      "thresholds": [
+        2.7,
+        -2.7
+      ],
+      "attribution": {
+        "bull_force": 0,
+        "bear_force": -5.4,
+        "push": [],
+        "drag": [
+          {
+            "key": "tlt",
+            "name": "美國20年期公債ETF",
+            "value": "-1.74%",
+            "base": -1.0,
+            "weight": 3.0,
+            "contribution": -3.0,
+            "note": "",
+            "analysis": "力道非常強，美債價格走跌，台灣債券型ETF開盤同向承壓"
+          },
+          {
+            "key": "tnx_inv",
+            "name": "美債10年殖利率(債券效應)",
+            "value": "+2.85%",
+            "base": -0.95,
+            "weight": 2.0,
+            "contribution": -1.9,
+            "note": "",
+            "analysis": "力道非常強，殖利率走升，資金可能轉向新發債券，對高股息股與債券型ETF形成壓力"
+          },
+          {
+            "key": "move",
+            "name": "美債波動率指數(MOVE)",
+            "value": "+13.15% (100.3)",
+            "base": -1.0,
+            "weight": 0.5,
+            "contribution": -0.5,
+            "note": "",
+            "analysis": "力道非常強，債市波動率升溫，利率前景不確定性升高，對債券型ETF形成壓力"
+          }
+        ],
+        "neutral": [
+          {
+            "key": "vix_bond",
+            "name": "VIX 恐慌(避險效應)",
+            "value": "17.7",
+            "base": 0,
+            "weight": 0.5,
+            "contribution": 0.0,
+            "note": "",
+            "analysis": "幾乎中性"
+          }
+        ]
+      },
+      "reasoning": "主由「美國20年期公債ETF、美債10年殖利率(債券效應)、美債波動率指數(MOVE)」壓低（合計 -5.4），且無明顯支撐因子。",
+      "confidence": {
+        "label": "很高",
+        "dots": "●●●●●",
+        "note": ""
+      },
+      "plain_summary": "昨晚美國20年期公債ETF、美債10年殖利率(債券效應)表現疲弱，可能拖累今天台股偏向下跌。",
+      "label": "債券型",
+      "open_call": {
+        "direction": "開低 📉",
+        "cls": "bear"
+      },
+      "intraday_call": {
+        "direction": "偏空延續 📉",
+        "cls": "bear"
+      }
+    }
+  },
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01 08:37",
+  "actual": null
+}
